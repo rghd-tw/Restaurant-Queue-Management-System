@@ -1,0 +1,1 @@
+Software Requirements Specification (SRS) documentation for the Restaurant Queue Management System, including functional requirements, non-functional requirements, external interface requirements, requirements engineering plan, and use case model.
